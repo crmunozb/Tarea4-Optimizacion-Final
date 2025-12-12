@@ -1,0 +1,26 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.pyc
+
+# =====================
+# Resultados
+# =====================
+results/*.csv
+!results/INFORME_FINAL_FULL.csv
+
+# =====================
+# Datos
+# =====================
+data/*
+!data/scaled/
+!data/scaled/*.csv
+
+# =====================
+# Otros
+# =====================
+.env
+all-files.txt
+*.zip
+archive.zip
